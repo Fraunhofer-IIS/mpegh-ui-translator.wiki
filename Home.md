@@ -84,7 +84,7 @@ mpeghuitranslator is built and tested using the following architectures and tool
 # Build instructions
 
 See [build instructions](Build-instructions).
- 
+
 # Contributing
 
 Contributions may be done through a pull request to the upstream repository.
@@ -100,11 +100,11 @@ Contributions may be done through a pull request to the upstream repository.
 
 # License
 
-Please see the [LICENSE.txt][license] file for the terms of use that apply to the software in this repository.
+Please see the [LICENSE.txt][license] file for the terms of use that apply to the software in this repository.
 
 Fraunhofer supports the development of MPEG-H products and services by offering additional software, documentation, and technical advice. In addition, it operates the MPEG-H Trademark Program to ease interoperability testing of end-products. Please visit [www.mpegh.com][mpegh] for more information.
 
-For more information, please contact amm-info@iis.fraunhofer.de
+For more information, please contact amm-info@iis.fraunhofer.de
 
 [mpegh]: https://mpegh.com
 [mpegh-broadcast]: https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/mpegh.html
