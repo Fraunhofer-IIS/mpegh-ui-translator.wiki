@@ -1,6 +1,8 @@
 # Introduction
 The **MPEG-H UI Translator** is a library for converting MPEG-H 3D Audio UI Manager AudioScenes and ActionEvents between the XML format used by the [MPEG-H 3DA UI Manager][decoder] and a proposed JSON format for application standards (such as the TV 3.0 standard in Brazil) as defined in the `json_schema/` folder of this project.
 
+For an overview of the complete MPEG-H Audio receiver ecosystem, see the [MPEG-H Audio Wiki](https://github.com/Fraunhofer-IIS/mpeg-h-audio/wiki).
+
 # Supported architectures
 
 mpeghuitranslator is built and tested using the following architectures and toolchains:
